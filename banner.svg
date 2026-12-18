@@ -1,0 +1,76 @@
+<svg width="1200" height="270" viewBox="0 0 1200 270" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#090B10"/>
+      <stop offset="55%" stop-color="#0F131C"/>
+      <stop offset="100%" stop-color="#171D2B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="85%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#F97316" stop-opacity="0.24"/>
+      <stop offset="65%" stop-color="#F97316" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#F97316" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="orangeLine" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="50%" stop-color="#EA580C"/>
+      <stop offset="100%" stop-color="#1E293B"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94A3B8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- Card Container -->
+  <rect width="1200" height="270" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="270" rx="16" fill="url(#grid)"/>
+  <rect width="1200" height="270" rx="16" fill="url(#glow)"/>
+  <rect x="0.5" y="0.5" width="1199" height="269" rx="15.5" stroke="#242C3F" stroke-width="1"/>
+
+  <!-- Bottom Orange Accent Bar -->
+  <rect x="0" y="265" width="1200" height="5" rx="2" fill="url(#orangeLine)"/>
+
+  <!-- Status Pill -->
+  <rect x="48" y="36" width="346" height="28" rx="14" fill="#F97316" fill-opacity="0.14" stroke="#F97316" stroke-opacity="0.45" stroke-width="1"/>
+  <circle cx="66" cy="50" r="4.5" fill="#F97316"/>
+  <text x="80" y="54.5" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="12.5" font-weight="600" fill="#FDBA74">
+    Open to Remote · Part-Time / Contractor / Full-Time
+  </text>
+
+  <!-- Main Name & Title -->
+  <text x="48" y="114" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF">
+    Leandro Nahuel Gimenez
+  </text>
+  <text x="48" y="148" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="20" font-weight="600" fill="#FB923C">
+    Full Stack .NET Developer &amp; Product Engineer
+  </text>
+  <text x="48" y="182" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="14.5" font-weight="500" fill="#CBD5E1">
+    C# · .NET 8 · ASP.NET Core · SQL Server · EF Core · REST APIs · Webhooks · Multi-Tenant SaaS
+  </text>
+
+  <!-- Location & Engineering line -->
+  <text x="48" y="224" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="13.5" font-weight="500" fill="#94A3B8">
+    Tucumán, Argentina (UTC-3)  ·  Information Systems Engineering (UTN FRT)  ·  5+ yrs ERP &amp; Data Systems
+  </text>
+
+  <!-- Right Panel: Live Production Ecosystem -->
+  <rect x="820" y="38" width="332" height="194" rx="12" fill="#0B0E15" fill-opacity="0.78" stroke="#242C3F" stroke-width="1"/>
+  <text x="842" y="66" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11.5" font-weight="700" letter-spacing="1.2" fill="#94A3B8">
+    SELLARIS ECOSYSTEM · LIVE IN PRODUCTION
+  </text>
+  <line x1="842" y1="78" x2="1130" y2="78" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Item 1 -->
+  <circle cx="850" cy="105" r="4.5" fill="#10B981"/>
+  <text x="866" y="104" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Sellaris Commerce</text>
+  <text x="866" y="121" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">sellaris.com.ar · Multi-Tenant Store &amp; QR KDS</text>
+
+  <!-- Item 2 -->
+  <circle cx="850" cy="153" r="4.5" fill="#10B981"/>
+  <text x="866" y="152" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Sellaris ERP</text>
+  <text x="866" y="169" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">erp.sellaris.com.ar · Cloud POS &amp; ARCA WSFE</text>
+
+  <!-- Item 3 -->
+  <circle cx="850" cy="201" r="4.5" fill="#10B981"/>
+  <text x="866" y="200" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Sellaris Agentis</text>
+  <text x="866" y="217" font-family="Segoe UI, Inter, -apple-system, sans-serif" font-size="11.5" fill="#94A3B8">agentis.sellaris.com.ar · Booking &amp; Clinical EHR</text>
+</svg>
